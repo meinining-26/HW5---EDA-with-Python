@@ -1,6 +1,6 @@
 # HW5 - EDA with Python
 This is the repository for Homework 5 - EDA with Python.
-I managed this repo locally and then pushed it to github, which location is 
+I managed this repo locally and then pushed it to github, which location is https://github.com/meinining-26/HW5---EDA-with-Python
 
 ## git commands
 In this homework, several git commands were used:
